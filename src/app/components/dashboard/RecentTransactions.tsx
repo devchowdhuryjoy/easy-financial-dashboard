@@ -73,7 +73,7 @@ export function RecentTransactions() {
                 {item.icon}
               </div>
               <div className="flex-1 ml-3">
-                <p className="text-sm font-medium text-gray-900 dark:text-white">{item.title}</p>
+                <p className="text-sm font-medium text-gray-900 dark:text-black">{item.title}</p>
                 <p className="text-xs text-gray-500 dark:text-gray-400">{item.description}</p>
               </div>
               <div className={`text-sm font-semibold ${item.positive ? 'text-green-500' : 'text-red-500'}`}>
