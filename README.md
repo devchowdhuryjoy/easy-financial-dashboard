@@ -22,7 +22,7 @@ A modern, responsive dashboard application built with Next.js, Ant Design, and T
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/easy-financial-dashboard.git
+git clone https://github.com/devchowdhuryjoy/easy-financial-dashboard.git
 cd easy-financial-dashboard
 npm install antd @ant-design/icons axios recharts react-icons
 npm install --save-dev @types/node
